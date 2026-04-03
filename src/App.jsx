@@ -2,6 +2,7 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import HowToGet from './components/HowToGet'
 import Offers from './components/Offers'
+import Testimonials from './components/Testimonials'
 import Footer from './components/Footer'
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
         <Hero />
         <HowToGet />
         <Offers />
+        <Testimonials />
       </main>
       <Footer />
     </div>
